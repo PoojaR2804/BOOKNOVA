@@ -7,7 +7,7 @@ class Book(models.Model):
     price = models.IntegerField()
     image = models.URLField()
 
-    viewLink = models.URLField()
+    viewLink = models.CharField(max_length=500)
     downloadLink = models.CharField(max_length=300)
     preview = models.TextField()
     pages = models.IntegerField()

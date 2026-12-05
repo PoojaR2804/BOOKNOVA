@@ -78,6 +78,47 @@
   line-height: 1.7;
 }
 
+/* ---------- Read Online Button ---------- */
+
+.read-online-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  margin-top: 15px;
+  background: #496b45;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.read-online-btn:hover {
+  background: #3F5C3B;
+}
+
+/* ---------- PDF Reader ---------- */
+
+.book-reader {
+  width: 100%;
+  height: 750px;
+  margin-top: 20px;
+  background: #ffffff;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.book-reader iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* ---------- Download Button ---------- */
+
 .book-actions {
   display: flex;
   gap: 20px;
@@ -142,13 +183,18 @@
   }
 
   .view-btn,
-  .download-btn {
+  .download-btn,
+  .read-online-btn {
     width: 100%;
     text-align: center;
   }
 
   .book-preview {
     font-size: 15px;
+  }
+
+  .book-reader {
+    height: 600px;
   }
 }
 
@@ -174,5 +220,9 @@
   .book-preview {
     padding: 15px;
     font-size: 14px;
+  }
+
+  .book-reader {
+    height: 500px;
   }
 }
